@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <p class="eyebrow">Daily control panel</p>
+        <h1>Task Manager</h1>
+        <p class="subtitle">Manage your daily tasks</p>
+      </header>
+
+      <section class="panel">
+        <form id="task-form">
+          <input
+            id="task-title"
+            type="text"
+            placeholder="Add a new task..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <div class="filters">
+          <button data-filter="all" class="filter active">All</button>
+          <button data-filter="active" class="filter">Active</button>
+          <button data-filter="completed" class="filter">Completed</button>
+        </div>
+
+        <div id="status" class="status hidden"></div>
+        <div id="loading" class="loading hidden">Loading tasks...</div>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
